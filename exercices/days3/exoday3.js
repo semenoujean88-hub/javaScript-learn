@@ -138,23 +138,6 @@ if (firstName.length > lastName.length){
 // 15
 
 
-// const now = new Date()
-
-// const year = now.getFullYear()
-// const month = String(now.getMonth() + 1)
-// const day = String(now.getDate())
-// const hours = String(now.getHours())
-// const minutes = String(now.getMinutes())
-
-// const format1 = `${year}-${month}-${day} ${hours}:${minutes}`
-// const format2 = `${day}-${month}-${year} ${hours}:${minutes}`
-// const format3 = `${day}/${month}/${year} ${hours}:${minutes}`
-
-// console.log(`AAAA-MM-JJ HH:mm : ${format1}`)
-// console.log(`JJ-MM-AAAA HH:mm : ${format2}`)
-// console.log(`JJ/MM/AAAA HH:mm : ${format3}`)
-
-// EXERCICE 3
 const now = new Date()
 
 const year = now.getFullYear()
@@ -163,7 +146,24 @@ const day = String(now.getDate())
 const hours = String(now.getHours())
 const minutes = String(now.getMinutes())
 
-console.log(`${year}-${month}-${day} ${hours}:${minutes}`)
+const format1 = `${year}-${month}-${day} ${hours}:${minutes}`
+const format2 = `${day}-${month}-${year} ${hours}:${minutes}`
+const format3 = `${day}/${month}/${year} ${hours}:${minutes}`
+
+console.log(`AAAA-MM-JJ HH:mm : ${format1}`)
+console.log(`JJ-MM-AAAA HH:mm : ${format2}`)
+console.log(`JJ/MM/AAAA HH:mm : ${format3}`)
+
+// EXERCICE 3
+// const now = new Date()
+
+// const year = now.getFullYear()
+// const month = String(now.getMonth() + 1)
+// const day = String(now.getDate())
+// const hours = String(now.getHours())
+// const minutes = String(now.getMinutes())
+
+// console.log(`${year}-${month}-${day} ${hours}:${minutes}`)
 
 
 

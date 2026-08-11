@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="solar.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <video autoplay muted loop id="bg-video">
+      <source src="vecteezy_neon-lights-particles-space-in-dark-tunnel_3539121.mp4" type="video/mp4" />
+    </video>
+
+    <h1>Calculate a weight of an object on a planet</h1>
+    <section>
+      <div>
+        <label for="masse"></label>
+        <input
+          type="number"
+          name=""
+          id="planet"
+          placeholder="masse en kilogramme"
+        />
+      </div>
+      <div>
+        <label for="planet"></label>
+        <select name="planet" id="planet" aria-placeholder="earth">
+          <option value="">--Veuillez choisir une option--</option>
+          <option value="earth">earth</option>
+          <option value="nepturn">nepturn</option>
+          <option value="jupiter">jupiter</option>
+          <option value="venus">venus</option>
+          <option value="pluton">pluton</option>
+          <option value="Mars">Mars</option>
+        </select>
+      </div>
+      <div>
+        <button>calculate weight</button>
+      </div>
+    </section>
+    <section>
+      <div id="image" class="mass">
+        <p><span>masse is required</span></p>
+      </div>
+    </section>
+  </body>
+</html>
